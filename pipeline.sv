@@ -29,7 +29,7 @@ input logic [(data_width-1):0]data_in,
 input logic valid_in,input logic ready_out,
 
 //output interface
-output logic [(data_width-1):1]data_out,output logic valid_out,output logic ready_in
+    output logic [(data_width-1):0]data_out,output logic valid_out,output logic ready_in
     );
    logic [(data_width-1):0] temp_reg;
    logic valid_reg;
